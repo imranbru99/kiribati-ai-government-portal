@@ -1,0 +1,503 @@
+{
+  "name": "Kiribati",
+  "slug": "kiribati",
+  "iso2": "KI",
+  "accent": "#CE1126",
+  "capital": "South Tarawa",
+  "officialName": "Republic of Kiribati",
+  "tagline": "Tarawa ministry desks for health, schools, and the Line and Phoenix islands",
+  "population": "≈130,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Gilbertese"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Health referrals written for the Ministry of Health and Medical Services on South Tarawa",
+    "Fisheries papers kept at Fisheries and Marine Resources Development",
+    "Island-group routing for the Gilberts, the Phoenix Islands, and the Line Islands"
+  ],
+  "priorityServices": [
+    "health-medical-services",
+    "education",
+    "finance",
+    "fisheries",
+    "environment-lands",
+    "line-phoenix"
+  ],
+  "nationalFocus": "Getting health referrals, school postings, and fisheries papers to the Tarawa ministry or the island council that can actually act.",
+  "geo": {
+    "levels": [
+      "Island group",
+      "Island council",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Gilbert Islands",
+        "districts": [
+          {
+            "name": "Tarawa",
+            "areas": [
+              "Bairiki",
+              "Betio",
+              "Bikenibeu"
+            ]
+          },
+          {
+            "name": "Abaiang",
+            "areas": [
+              "Taburao",
+              "Tuarabu",
+              "Nuotaea"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Line Islands",
+        "districts": [
+          {
+            "name": "Kiritimati",
+            "areas": [
+              "London",
+              "Tabwakea",
+              "Banana"
+            ]
+          },
+          {
+            "name": "Tabuaeran",
+            "areas": [
+              "Tenenebo",
+              "Aontenaa",
+              "Paelau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Phoenix Islands",
+        "districts": [
+          {
+            "name": "Kanton",
+            "areas": [
+              "Kanton village",
+              "Airstrip",
+              "Lagoon shore"
+            ]
+          },
+          {
+            "name": "Orona",
+            "areas": [
+              "Orona settlement",
+              "Lagoon",
+              "Reef edge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The elected president is both head of state and head of government and chooses the cabinet from members of the Maneaba ni Maungatabu.",
+  "executive": "President Taneti Maamau is head of state and head of government. Cabinet ministers are members of the Maneaba. Verified 2 December 2026 against the list of current heads of state and government.",
+  "repoDescription": "Kiribati citizen desk for President Maamau's cabinet, the Ministry of Health and Medical Services, and the Ministry of Line and Phoenix Islands Development.",
+  "sources": [
+    "https://www.president.gov.ki/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Kiribati"
+  ],
+  "ministries": [
+    {
+      "slug": "health-medical-services",
+      "name": "Ministry of Health and Medical Services",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health and Medical Services runs Tungaru Central Hospital and the clinics on the outer islands.",
+      "services": [
+        {
+          "name": "Outer-island clinic referral",
+          "description": "A clinic refers a patient to Tungaru Central Hospital when local care is not enough Residents of Kiribati file this with Ministry of Health and Medical Services."
+        },
+        {
+          "name": "Child health card",
+          "description": "A clinic updates the child health card used for vaccines Residents of Kiribati file this with Ministry of Health and Medical Services."
+        },
+        {
+          "name": "Medicine stock notice",
+          "description": "An island council asks the ministry which medicines are on the next ship Residents of Kiribati file this with Ministry of Health and Medical Services."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts Outer-island clinic referral when the applicant lives outside the main city",
+        "A Child health card file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Medicine stock notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Outer-island clinic referral packet, matching the civil identity record.",
+        "Scan Child health card supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Outer-island clinic referral",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A clinic refers a patient to Tungaru Central Hospital when local care is not enough Residents of Kiribati file this with Ministry of Health and Medical Services."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Outer-island clinic referral form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Outer-island clinic referral at Ministry of Health and Medical Services and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education staffs primary and secondary schools and posts teachers to outer islands.",
+      "services": [
+        {
+          "name": "Primary school place",
+          "description": "Parents enroll a child at the island primary school Residents of Kiribati file this with Ministry of Education."
+        },
+        {
+          "name": "Junior secondary placement",
+          "description": "A pupil is placed in a junior secondary school, sometimes off-island Residents of Kiribati file this with Ministry of Education."
+        },
+        {
+          "name": "Teacher posting query",
+          "description": "A teacher asks where the next posting will be Residents of Kiribati file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts Primary school place when the applicant lives outside the main city",
+        "A Junior secondary placement file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Teacher posting query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Primary school place packet, matching the civil identity record.",
+        "Scan Junior secondary placement supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Primary school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents enroll a child at the island primary school Residents of Kiribati file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Primary school place form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Primary school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Economic Development",
+      "icon": "Banknote",
+      "description": "Finance and Economic Development prepares the budget, collects revenue, and pays public servants.",
+      "services": [
+        {
+          "name": "Business licence fee",
+          "description": "A small business pays the licence fee the finance ministry records Residents of Kiribati file this with Ministry of Finance and Economic Development."
+        },
+        {
+          "name": "Copra subsidy query",
+          "description": "A grower asks how the copra subsidy is being paid Residents of Kiribati file this with Ministry of Finance and Economic Development."
+        },
+        {
+          "name": "Public salary inquiry",
+          "description": "A public servant asks which pay run holds a missing salary Residents of Kiribati file this with Ministry of Finance and Economic Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts Business licence fee when the applicant lives outside the main city",
+        "A Copra subsidy query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Public salary inquiry after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Business licence fee packet, matching the civil identity record.",
+        "Scan Copra subsidy query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Business licence fee",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A small business pays the licence fee the finance ministry records Residents of Kiribati file this with Ministry of Finance and Economic Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Business licence fee form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Business licence fee at Ministry of Finance and Economic Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries and Marine Resources Development",
+      "icon": "Fish",
+      "description": "This ministry licenses fishing and manages the marine resources that dominate the economy.",
+      "services": [
+        {
+          "name": "Artisanal fishing licence",
+          "description": "A local fisher applies for the artisanal licence Residents of Kiribati file this with Ministry of Fisheries and Marine Resources Development."
+        },
+        {
+          "name": "Observer report",
+          "description": "A fisheries observer files the trip report the ministry requires Residents of Kiribati file this with Ministry of Fisheries and Marine Resources Development."
+        },
+        {
+          "name": "Transshipment query",
+          "description": "An agent asks which transshipment rule applies inside the exclusive economic zone Residents of Kiribati file this with Ministry of Fisheries and Marine Resources Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts Artisanal fishing licence when the applicant lives outside the main city",
+        "A Observer report file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Transshipment query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Artisanal fishing licence packet, matching the civil identity record.",
+        "Scan Observer report supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Artisanal fishing licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A local fisher applies for the artisanal licence Residents of Kiribati file this with Ministry of Fisheries and Marine Resources Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Artisanal fishing licence form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Artisanal fishing licence at Ministry of Fisheries and Marine Resources Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment-lands",
+      "name": "Ministry of Environment, Lands and Agricultural Development",
+      "icon": "Leaf",
+      "description": "This ministry records land, much of it customary, and agricultural and environment permits.",
+      "services": [
+        {
+          "name": "Land title search",
+          "description": "A family asks the lands office what is recorded for a plot Residents of Kiribati file this with Ministry of Environment, Lands and Agricultural Development."
+        },
+        {
+          "name": "Agricultural seedling request",
+          "description": "A grower requests seedlings from the agricultural division Residents of Kiribati file this with Ministry of Environment, Lands and Agricultural Development."
+        },
+        {
+          "name": "Environment permit",
+          "description": "A project asks whether an environment permit is required Residents of Kiribati file this with Ministry of Environment, Lands and Agricultural Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts Land title search when the applicant lives outside the main city",
+        "A Agricultural seedling request file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Environment permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Land title search packet, matching the civil identity record.",
+        "Scan Agricultural seedling request supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Land title search",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A family asks the lands office what is recorded for a plot Residents of Kiribati file this with Ministry of Environment, Lands and Agricultural Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Land title search form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Land title search at Ministry of Environment, Lands and Agricultural Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "line-phoenix",
+      "name": "Ministry of Line and Phoenix Islands Development",
+      "icon": "Plane",
+      "description": "This ministry exists to administer Kiritimati and the Phoenix Islands, which are not run as Tarawa suburbs.",
+      "services": [
+        {
+          "name": "Kiritimati residency paper",
+          "description": "A person asks which paper is required to reside and work on Kiritimati Residents of Kiribati file this with Ministry of Line and Phoenix Islands Development."
+        },
+        {
+          "name": "Freight priority",
+          "description": "An island office asks how freight to the Line Islands is prioritized Residents of Kiribati file this with Ministry of Line and Phoenix Islands Development."
+        },
+        {
+          "name": "Phoenix access permit",
+          "description": "A visitor asks whether landing at Kanton needs a permit Residents of Kiribati file this with Ministry of Line and Phoenix Islands Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts Kiritimati residency paper when the applicant lives outside the main city",
+        "A Freight priority file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Phoenix access permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Kiritimati residency paper packet, matching the civil identity record.",
+        "Scan Freight priority supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Kiritimati residency paper",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person asks which paper is required to reside and work on Kiritimati Residents of Kiribati file this with Ministry of Line and Phoenix Islands Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Kiritimati residency paper form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Kiritimati residency paper at Ministry of Line and Phoenix Islands Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure-energy",
+      "name": "Ministry of Infrastructure and Sustainable Energy",
+      "icon": "Zap",
+      "description": "Infrastructure and Sustainable Energy looks after power, water, and causeways, especially on South Tarawa.",
+      "services": [
+        {
+          "name": "PUB connection",
+          "description": "A household asks the public utility about a power or water connection Residents of Kiribati file this with Ministry of Infrastructure and Sustainable Energy."
+        },
+        {
+          "name": "Causeway damage report",
+          "description": "A council reports damage on a causeway Residents of Kiribati file this with Ministry of Infrastructure and Sustainable Energy."
+        },
+        {
+          "name": "Solar kit query",
+          "description": "An outer island asks about a ministry solar installation Residents of Kiribati file this with Ministry of Infrastructure and Sustainable Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts PUB connection when the applicant lives outside the main city",
+        "A Causeway damage report file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Solar kit query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the PUB connection packet, matching the civil identity record.",
+        "Scan Causeway damage report supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "PUB connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household asks the public utility about a power or water connection Residents of Kiribati file this with Ministry of Infrastructure and Sustainable Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the PUB connection form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge PUB connection at Ministry of Infrastructure and Sustainable Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Landmark",
+      "description": "Internal Affairs supervises island councils and local administration Residents of Kiribati use Ministry of Internal Affairs for this work.",
+      "services": [
+        {
+          "name": "Island council minute",
+          "description": "A council files minutes the ministry requires Residents of Kiribati file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Local by-law query",
+          "description": "A village asks whether a by-law has been confirmed Residents of Kiribati file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Disaster desk contact",
+          "description": "A council asks which internal-affairs desk handles a storm report Residents of Kiribati file this with Ministry of Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Kiribati, which counter accepts Island council minute when the applicant lives outside the main city",
+        "A Local by-law query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Disaster desk contact after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Island council minute packet, matching the civil identity record.",
+        "Scan Local by-law query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Island council minute",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A council files minutes the ministry requires Residents of Kiribati file this with Ministry of Internal Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Island council minute form must match the identity document Kiribati already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Island council minute at Ministry of Internal Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
